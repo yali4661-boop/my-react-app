@@ -4,7 +4,7 @@ import './Navbar.css'
 
 function Navbar() {
 	return (
-		<nav className="navbar navbar-expand-lg navbar-light ">
+		<nav className="navbar navbar-expand-lg navbar-light position-fixed w-100 top-0 z-3 ">
 			<div className="container">
 				<NavLink className="navbar-brand text-uppercase text-white fs-2 fw-bold" to="/">Start Framework</NavLink>
 				<button
